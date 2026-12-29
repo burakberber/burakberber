@@ -32,6 +32,6 @@ The [EvoDOM data pipeline](https://github.com/burakberber/evodom/blob/main/cloud
 
 | Question | Project |
 | --- | --- |
-| Did a redirect lead to a page with a conflicting canonical tag or an unexpected `noindex` directive? | [Page Signal Check · Python](https://github.com/burakberber/page-signal-check) |
+| Does a promotion calendar improve daily demand forecasts? | [ARIMA vs ARIMAX · Python](https://burakberber.github.io/forecast-error.html) |
 | Why can per-digit accuracy and a confusion matrix disagree in the same image classification demo? | [MNIST with TensorFlow.js](https://github.com/burakberber/cnn-tensorflow-js#evaluation) |
 | Does a search for `ığdır` find `IĞDIR`? | [Turkish locale tests · Node.js](https://github.com/burakberber/turkce-veri-testleri) |
