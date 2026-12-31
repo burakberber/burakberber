@@ -6,6 +6,12 @@ I build tools to check what a storefront records and measure what changes when a
 
 [Interactive examples](https://burakberber.github.io/) · [EvoDOM demo](https://burakberber.github.io/evodom/) · [Experiment analysis and data pipelines](https://github.com/burakberber/evodom/tree/main/cloud)
 
+## Can a favorite restaurant help you choose dinner abroad?
+
+[**ChatAtlas**](https://burakberber.github.io/ChatAtlas/) compares a favorite from home with menus, review themes and dish prices in Berlin and London. Switch the reference restaurant to see how the ranking changes.
+
+You can also extract shared places from [WhatsApp exports](https://burakberber.github.io/ChatAtlas/whatsapp-location-history.html), match Tripadvisor restaurant links and [convert Google Takeout to GPX, KML or GeoJSON](https://burakberber.github.io/ChatAtlas/google-maps-to-gpx.html). The browser processes your files locally. [Source and tests](https://github.com/burakberber/ChatAtlas)
+
 ## Did checkout send the right amount to Google Tag Manager?
 
 A Turkish storefront displays **₺1.234,56**. The purchase event should carry the number `1234.56`. A string like `"1.234,56"` can look right in a preview and still fail validation.
