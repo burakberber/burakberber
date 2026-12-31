@@ -12,17 +12,13 @@ I build tools to check what a storefront records and measure what changes when a
 
 You can also extract shared places from [WhatsApp exports](https://burakberber.github.io/ChatAtlas/whatsapp-location-history.html), match Tripadvisor restaurant links and [convert Google Takeout to GPX, KML or GeoJSON](https://burakberber.github.io/ChatAtlas/google-maps-to-gpx.html). The browser processes your files locally. [Source and tests](https://github.com/burakberber/ChatAtlas)
 
-## Did checkout send the right amount to Google Tag Manager?
+## Can you trust your checkout data across markets?
 
-A Turkish storefront displays **₺1.234,56**. The purchase event should carry the number `1234.56`. A string like `"1.234,56"` can look right in a preview and still fail validation.
+A shopper in New York sees **$1,234.56**, one in Berlin sees **1.234,56 €**, and one in Tokyo sees **¥12,345**. Each storefront formats prices for its customers. Analytics needs a numeric amount and the currency of the order.
 
-[**GTM Purchase Validator**](https://github.com/burakberber/gtm-purchase-validator) checks the event in GTM Preview or from a local JSON file. With Node.js 22+, run this from the repository root:
+[**GTM Purchase Validator**](https://github.com/burakberber/gtm-purchase-validator) checks purchase events in Google Tag Manager Preview or in automated tests. It flags quoted amounts, missing transaction IDs, invalid currency codes and incomplete items before a checkout change ships.
 
-```sh
-node validate.mjs purchase.json
-```
-
-The [sample event](https://github.com/burakberber/gtm-purchase-validator/blob/main/purchase.json) returns `pass`. Change the value to the quoted string above and the validator reports `value must be a finite number`.
+[Try the interactive demo](https://burakberber.github.io/gtm-purchase-event.html) · [Explore the regression tests](https://github.com/burakberber/gtm-purchase-validator/blob/main/validate.test.mjs)
 
 ## Which storefront changes are worth an A/B test?
 
